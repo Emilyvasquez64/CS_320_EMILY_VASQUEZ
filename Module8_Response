@@ -1,0 +1,21 @@
+How can I ensure that my code, program, or software is functional and secure?
+To make sure my code is functional and secure, I focus on testing and validation. 
+In my Contact and ContactService classes, I added validation rules to check that inputs were valid before creating or updating a contact. 
+For example, I made sure contact IDs were unique, first and last names were under ten characters, and phone numbers were exactly ten digits. 
+Then, in ContactTest and ContactServiceTest, I used JUnit 5 to confirm that everything worked the way it should. 
+I tested both valid and invalid inputs so I could see how the program behaved in normal and edge cases. 
+This helped me catch errors early, like making sure adding a duplicate contact ID or entering a null value would throw an exception. 
+By testing carefully and enforcing validation rules, I made sure the program was both reliable and safe from bad data.
+How do I interpret user needs and incorporate them into a program?
+When I look at user needs, I try to think about what the user actually wants to accomplish and how to make that happen in code. 
+For example, users need to be able to store and manage contact information easily, so I designed the ContactService class to handle adding, deleting, and updating contacts. 
+I also made sure that the Contact class stored only the essential information: ID, first name, last name, phone, and address.
+Each requirement from the user, like keeping IDs unique or limiting how long names can be, turned into a rule in my code and a test in my JUnit files. 
+The tests helped me confirm that these user requirements were actually being met. 
+Translating user needs into clear validation rules and test cases helped me create a program that behaves the way users expect it to.
+How do I approach designing software?
+When I design software, I like to start small and focus on structure. For my Contact project, I first thought about what kind of data needed to be stored and how users would interact with it. 
+I separated the program into two main parts: the Contact class that holds the data and the ContactService class that manages it. This made the design simple and easy to maintain.
+I also made sure to write tests for everything from the start.
+ContactTest checked that the Contact class handled valid and invalid data correctly, while ContactServiceTest made sure that adding, deleting, and updating contacts worked as expected.
+Designing the software this way taught me how important it is to keep classes focused on one job and to always back up design choices with solid testing.
